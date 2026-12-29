@@ -1,0 +1,15 @@
+# Copyright (C) 2026 TuringMindset
+# SPDX-License-Identifier: GPL-3.0-only
+# See LICENSE at the project root for terms and warranty disclaimer.
+App(
+    appid="radio_two",
+    name="Radio Two",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="radio_two_app",
+    requires=["gui", "storage", "dialogs"],
+    stack_size=4096,
+    fap_category="Tools",
+    fap_version="1.24",
+    fap_file_assets="intro_assets",
+    fap_icon="radio_two.png",
+)

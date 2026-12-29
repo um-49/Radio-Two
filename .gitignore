@@ -1,0 +1,15 @@
+# uFBT / generated local build outputs
+radio_two/dist/
+radio_two/.vscode/
+.ufbt/
+*.fap
+*.elf
+*.o
+*.a
+*.impsyms
+# Python caches and editor/OS files
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,67 @@
+Radio Two 1.24
+Official SDK 1.5.1 / API 88.2 / target 7 clean compile and APPCHK PASS.
+Inherited nonfatal deprecated view_dispatcher_enable_queue warning remains.
+FAP 163996 bytes; animation asset 76799 bytes, verified in .fapassets.
+Confirmed compiled 1.24 About title and all seven legal-notice lines.
+Full unmodified GNU GPLv3 text included in source.
+Core C/H code equivalent to 1.16.9 after removing added license comments
+and reversing the version/About text; only intro art metadata renewed.
+Both original MID assets unchanged.
+13 host test suites passed. Physical About readability and device regression
+remain pending.
+PASS scenario 0
+PASS scenario 1
+PASS scenario 2
+PASS scenario 3
+PASS scenario 4
+PASS scenario 5
+PASS scenario 6
+PASS scenario 7
+PASS scenario 8
+PASS scenario 9
+PASS scenario 10
+PASS both addresses, stereo configuration, RF readback, signed audio level, overmodulation, continuous normal mode
+PASS bus, ID, command, timeout, RF/audio readback, and active-loss faults
+PASS cancellation and restart at all 48 startup tick boundaries
+PASS injected faults at every startup write (17) and read (20)
+PASS normal and emergency continuous session tick wraparound
+PASS invalid frequency and idempotent stop
+PASS default lock, unknown mode, mode change stops RF, emergency continuous at same RF setting, manual stop relocks
+PASS RF lock at all startup boundaries and invalid active policy fail-closed
+PASS full range requires separate explicit mode; normal/emergency remain at 88 dBuV
+PASS max rated output in continuous bench mode at both addresses, active monitoring and manual stop
+PASS bench-mode lock at all 48 startup boundaries
+PASS bench-mode injected faults at every startup write (17) and read (20)
+PASS max-power readback and active-loss faults, latched power guard, and no carryover to normal mode
+PASS fault diagnostics retain full-range requested mode and actual power after safe reset
+PASS six one-hour simulated sessions (all three modes): manual stop and late I2C loss
+PASS resumed dispatcher gap and active same-power policy mutation reset
+PASS FM lock priority and isolation across 250 input sequences
+PASS 1000 valid lengths and unchanged RT04 frame layout
+PASS invalid lengths and embedded NUL rejected
+PASS every one of 1009 truncated-frame positions recovers after idle
+PASS rollover, corrupt CRC, framing noise and consecutive frames
+PASS 200000 pseudo-random bytes, parser bounds and canaries
+PASS all 6.25-kHz fine-tuning steps and band boundaries
+PASS all Sub-GHz scan bins, FM channel grid, bounds, tuning and meter scaling
+PASS six preset values, round trip, CRC corruption, invalid frequencies
+PASS incoming-message notification deduplication and tick rollover
+PASS receive-only SI4713 all 100 FM channels on both I2C addresses; no nonzero power commands
+PASS SI4713 scan cancellation, missing/wrong chip, stuck STC, bad RF/readback, all startup I/O faults, rollover
+PASS optional SI4703 tuner ID, oscillator, muted tuning, all 100 channels, stereo/RSSI, 16 volume levels
+PASS SI4703 cancellation, missing/wrong chip, failed/stalled tune, every startup I/O fault, active disconnect, rollover
+PASS dual CC1101 source, held handoff, NRF24 meter, complete scan, packet display and exit cleanup
+PASS raw CC1101 internal/external/dual, FM/OOK, retune, mute, busy speaker and ordered release; all reception tones and packet alerts
+PASS primary receiver ordering, audio volume, gates, mute, test speaker, refresh pause, queued SI4713 tuning and stale-result suppression
+PASS user MIDI 64 pitches, two exact 8-second loops, 60 ms gates, default mute, retune, speaker contention, late callback, tick rollover and stop
+PASS receiver UI lifecycle, internal begin-without-callback, scans, presets, optional tuner, external missing/failure/success, listener selection, cancellation and reload
+PASS nRF24 84 receive-only channels, RPD, CE sequencing, power-down and no ACK/TX payload
+PASS nRF24 every startup SPI fault, no device, invalid RPD/ACK readback and rollover
+PASS addressed RT25 text framing, 23-byte limit, CRC, malformed input, bounded FIFO and no auto-ACK
+PASS dual SPI CS isolation, verified CC1101 idle/high-impedance, no CE drive on failed detection
+PASS dual CC1101 handoff verifies NRF24 power-down and holds CSN until release; absent NRF24 fails safely
+PASS all native animation frames decode, malformed frames rejected, complete timed note table, fade, -3 dB gain, all startup choices and legacy setting migration
+PASS intro start, exact duration, splash transition, skip, silent/music-busy modes, SD failures, late callbacks, tick rollover, ownership and cleanup
+PASS three 7x7 corner marks, transparent XOR, menu draw order, input pass-through and cleanup
+PASS media signatures, both exact decimal caps, transfer format mapping, 108 MB streaming WAV metadata, malformed bounds and prolonged retry pacing
+1725b6eab6f6f06a4896fcdd01545671e1ec537adc84f4bea01581e2cd79963d  RadioTwo_1.24.fap

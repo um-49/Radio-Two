@@ -1,0 +1,19 @@
+Radio Two
+Copyright (C) 2026 TuringMindset
+
+SPDX-License-Identifier: GPL-3.0-only
+
+Radio Two is licensed under the GNU General Public License, version 3
+only. The complete license is in LICENSE. The project source, build
+and generation scripts, and original Radio Two assets are included in
+this release under that license to the extent the project licensor holds
+the applicable rights.
+
+Flipper Zero is a third-party product. Flipper firmware and SDK,
+FFmpeg, Pillow, fonts and other separately installed dependencies
+retain their own licenses, trademarks and copyright notices. None is
+relicensed by this notice. The original project MIDI sources and
+generated note/art assets are included for rebuilding this release.
+
+This software is provided without warranty to the extent allowed by law.
+See sections 15-17 of LICENSE and the accompanying DISCLAIMER.md.
