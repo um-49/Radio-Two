@@ -1,0 +1,14 @@
+# TEMPLATE ONLY: substitute the actual GitHub repository origin and full SHA.
+# Submit to applications/Tools/radio_two/manifest.yml in the catalog fork.
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/um-49/Radio-Two.git
+    commit_sha: REPLACE_WITH_FULL_SOURCE_COMMIT_SHA
+    subdir: radio_two
+author: TuringMindset
+short_description: Radio monitoring and local communications
+description: "@catalog_description.md"
+changelog: "@docs/changelog.md"
+screenshots:
+  - screenshots/ss0.png
